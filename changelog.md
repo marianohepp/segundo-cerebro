@@ -4,6 +4,12 @@ Registro de qué se procesó y cuándo. Lo mantiene Claude.
 
 ---
 
+## 2026-11-29 — Eco Alacena: plan de campañas y 4 rondas en borrador en Meta
+- Plan de testeo en `H:\CEREBRO EBOOKS\PRODUCTOS\la-biblia-de-la-limpieza-natural\creativos\PLAN-CAMPANAS.md`: Spisso (regla), Bonardo (creativo) y Sangregorio (volumen). 4 rondas de 5 cada 48 h, USD 200.
+- Cargado en Meta como **borrador**, sin publicar: campaña `BLN_TEST_ABO_2026-11`, 18 conjuntos ABO a USD 5/día. Ronda 1 prendida; `R2_`/`R3_`/`R4_` apagadas. Mejoras de IA de Meta apagadas en todos los anuncios. Pedido de Mariano: "yo reviso y le doy el ok a publicar". (fuente: yo, sesión 2026-11-29)
+- Ronda 4 con 3 de 5: faltan H1/H2 (corte de ~20 s). Texto del V4 sin "7 días de garantía" (no verificado).
+- Pendiente de Mariano: medio de pago en Meta y compra de prueba (evento Comprar sin verificar). Un clic accidental en "Publicar" abrió el formulario de pago; se cerró sin cargar nada.
+
 ## 2026-11-29 — Eco Alacena: creativos lotes 3 y 4, voces, auditoría y b-roll
 - Lote 3 (15 App demo + 15 estáticos) y lote 4 (6 historias con fuente real) armados en `H:\CEREBRO EBOOKS`; 21 voces de ElevenLabs aprobadas.
 - Auditoría con jurado de los lotes 3 y 4 en `AUDITORIAS/2026-11-29-eco-alacena-lotes-3-y-4-jurado.md`. Decisión de Mariano: 5 mejores por tanda; sale primero la tanda A (`lote-3/SUBIR_tanda-A/`). (fuente: yo, sesión 2026-11-29)
