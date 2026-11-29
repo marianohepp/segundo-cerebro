@@ -4,6 +4,13 @@ Registro de qué se procesó y cuándo. Lo mantiene Claude.
 
 ---
 
+## 2026-11-29 — Eco Alacena: creativos lotes 3 y 4, voces, auditoría y b-roll
+- Lote 3 (15 App demo + 15 estáticos) y lote 4 (6 historias con fuente real) armados en `H:\CEREBRO EBOOKS`; 21 voces de ElevenLabs aprobadas.
+- Auditoría con jurado de los lotes 3 y 4 en `AUDITORIAS/2026-11-29-eco-alacena-lotes-3-y-4-jurado.md`. Decisión de Mariano: 5 mejores por tanda; sale primero la tanda A (`lote-3/SUBIR_tanda-A/`). (fuente: yo, sesión 2026-11-29)
+- Las 6 historias tienen versión con fotos sincronizadas a la voz (faster-whisper + Pexels + Wikimedia de dominio público). Clave de Pexels solo en `PRIVADO/`, nunca en markdown.
+- Impultienda: diagnóstico 10/11 ok; falta la compra de prueba. Nada prendido en Meta.
+- `HOT.md` refrescado (estaba al 2026-10-29).
+
 ## 2026-11-17 — Sistema "100K/mes" de Sangregorio
 - Nueva página `WIKI/sistema-100k-sangregorio.md`: el sistema completo, comparado con lo que ya tenemos, más 3 contradicciones con el plan 10k (comisión de Impultienda, Impultienda fuera de AR, segmentación por país vs. por idioma).
 - Fuente en `RAW/2026-11-17-sangregorio-sistema-100k.md` (resumen de Mariano del video).

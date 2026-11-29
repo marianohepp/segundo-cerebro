@@ -3,32 +3,31 @@
 > Lo primero que lee cada chat nuevo. Se refresca al cierre de sesión con /orden,
 > nunca a mitad. Lo largo vive en WIKI/estado-actual.md; esto es el resumen corto.
 
-_Última actualización: 2026-10-29_
+_Última actualización: 2026-11-29_
 
 ## Ahora
-- **Foco 2026-10-30:** (1) subir contenido de Fuxion (@emprendersaludable / TikTok);
-  (2) arrancar el test de Meta del lote 1 de Eco Alacena (20 anuncios,
-  CEREBRO EBOOKS/PRODUCTOS/la-biblia-de-la-limpieza-natural/creativos/lote-1).
-- Cerebro: sumado el kit de mantenimiento de Lucas (LBDP) — HOT.md, LECCIONES/,
-  JARDIN.md, /orden /aprende /jardin y 3 skills globales. Ver [[mantenimiento-cerebro]].
-- Fuxion: meta Premier Leader en el periodo 10 (sem 37-40/2026), DV4 10.178 → 15.000.
-- Método Instabiz (H:\INBIZ), oct 2026 – ene 2027.
-- Productos digitales: tienda Impultienda "La Biblia de la Limpieza Natural".
+- **Eco Alacena ("La Biblia de la Limpieza Natural", AR$ 14.999):** creativos listos, nada prendido.
+  Carpeta para subir: `H:\CEREBRO EBOOKS\PRODUCTOS\la-biblia-de-la-limpieza-natural\creativos\lote-3\SUBIR_tanda-A\`
+  (L3_13, 01, 03, 05, 04, en 9:16 y 4:5, con guía de carga). Reglas: [[proyecto-ebooks]].
+- Lote 4 "Lo que se viene": las 6 historias ahora tienen versión con fotos sincronizadas a la voz
+  (`lote-4-historias/videos/*_fotos.mp4`, Pexels + Wikimedia). Detalle en `H:\CEREBRO EBOOKS\changelog.md`.
+- Impultienda: diagnóstico 10/11 ok. Falta la compra de prueba (no hay ninguna venta registrada).
+- Fuxion: contenido @emprendersaludable (kit de 12 piezas en H:\INBIZ).
 
 ## Decisiones recientes
-- 2026-10-30 — Contenido Fuxion de hoy: las 12 piezas del test de alcance. Kit en
-  H:\INBIZ\02 EMPRENDER SALUDABLE. B5 = pilar 4. Falta: fijar umbrales y grabar. (fuente: yo)
-- 2026-10-29 — No se arma un cerebro nuevo: el kit LBDP se suma a SEGUNDO CEREBRO.
-  CEREBRO EBOOKS sigue separado (vendible/privado). (fuente: yo, sesión 2026-10-29)
-- 2026-10-28 — Magic Funnel (Jorge León): copiar la estrategia, no comprar.
-- 2026-10-28 — Multimedia vieja de H movida a D:\ARCHIVO H.
+- 2026-11-29 — En cada tanda salen los 5 mejores creativos, no todos (pauta USD 200/mes). (fuente: yo, sesión 2026-11-29)
+- 2026-11-29 — Sale primero la tanda A del lote 3 (App demo). (fuente: yo, sesión 2026-11-29)
+- 2026-11-29 — V4 v2 "App buscadora" aprobada como versión a lanzar. (fuente: yo, sesión 2026-11-29)
+- 2026-11-28 — Ebooks: manda el método Spisso Nivel 2. (fuente: yo, sesión 2026-11-28)
+- 2026-10-29 — El kit LBDP se suma a SEGUNDO CEREBRO; CEREBRO EBOOKS sigue separado. (fuente: yo)
 
 ## Hilos abiertos
-- WIKI/estado-actual.md está desactualizado (última fecha 2026-08-15).
-- RAW/ tiene grabaciones de Zoom (GMT2026…) sin procesar.
-- Robot Meta Ads: falta token y cuenta publicitaria.
-- Embudo PROA: sin reglas publicadas ni sitio en Netlify.
-- Radar de Vuelos: faltan claves y repo GitHub.
-- Wiki de H:\AGENTE IA FUXION  WP\wiki — decidir si se pasa a este cerebro.
-- Entrevista de objetivos (kit LBDP) — faltan los bloques de publicidad (4) y de
-  qué querés que haga solo el cerebro (5).
+- **Mariano:** prender la tanda A (~USD 50) o tanda A + tanda 1 del lote 1 (~USD 120); hacer la
+  compra de prueba y verificar eventos en el Administrador de eventos de Meta.
+- Después de 48 h de pauta: /auditor modo 2 con hook rate, CTR y ventas.
+- El PDF entregado sigue titulado "100 Recetas de Limpieza Casera" (el anuncio dice "La Biblia…").
+- Si van H1/H2 (historias) a testeo: re-auditar la versión con fotos antes de subir.
+- La búsqueda de la app falla con frases largas (mejora de producto).
+- WIKI/estado-actual.md desactualizado (2026-08-15). RAW/ con grabaciones de Zoom sin procesar.
+- Robot Meta Ads: falta token y cuenta publicitaria. Embudo PROA sin publicar.
+- Entrevista de objetivos LBDP: faltan bloques 4 (publicidad) y 5.
