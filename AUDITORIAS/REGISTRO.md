@@ -44,3 +44,39 @@
 | 2026-11-17 | Eco Alacena | Creativo video (Meta) | BLN_A1_H1_E01 — ¿Cuántos de estos tenés abajo de la pileta? (tanda 2) | 5,4 | — | ⏳ | — | [[2026-11-17-eco-alacena-lote-1-jurado]] |
 | 2026-11-17 | Eco Alacena | Creativo video (Meta) | BLN_A3_H2_E01 — El horno no se limpia refregando (tanda 3) | 5,4 | — | ⏳ | — | [[2026-11-17-eco-alacena-lote-1-jurado]] |
 | 2026-11-17 | Eco Alacena | Creativo video (Meta) | BLN_A4_H2_E01 — El sarro que no sale con nada (tanda 3) | 4,9 | — | ⏳ | — | [[2026-11-17-eco-alacena-lote-1-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | L3_13 — ¿Hace cuánto no desinfectás la esponja? (app demo, tanda A ★) | 7,7 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | L3_01 — ¿Grasa pegada en el horno? (app demo, tanda A ★) | 7,4 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | L3_03 — ¿Hongos en la silicona de la ducha? (app demo, tanda A ★) | 7,4 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | L3_05 — ¿Juntas negras en el baño? (app demo, tanda A ★) | 7,2 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | L3_04 — ¿La pileta no traga? (app demo, tanda A ★) | 7,2 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | L3_12 — ¿La parrilla después del asado? (app demo, tanda A) | 7,2 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | L3_02 — ¿El microondas todo salpicado? (app demo, tanda A) | 6,9 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | L3_07 — ¿Chicle pegado en la ropa? (app demo, tanda A) | 6,9 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | L3_10 — ¿La pava llena de sarro? (app demo, tanda A) | 6,9 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | L3_06 — ¿Se volcó vino en la ropa? (app demo, tanda A) | 6,7 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | L3_08 — ¿Manchas de desodorante? (app demo, tanda A) | 6,7 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | L3_09 — ¿La ropa blanca amarillenta? (app demo, tanda A) | 6,7 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | L3_14 — ¿El espejo se empaña siempre? (app demo, tanda A) | 6,4 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | L3_15 — ¿La campana pegajosa de grasa? (app demo, tanda A) | 6,4 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | L3_11 — ¿Tuppers manchados de salsa? (app demo, tanda A) | 6,2 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo estático (Meta) | L3_13 — Receta gratis: esponja (tanda B ★) | 7,8 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo estático (Meta) | L3_03 — Receta gratis: hongos en la silicona (tanda B ★) | 7,5 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo estático (Meta) | L3_04 — Receta gratis: pileta que no traga (tanda B ★) | 7,3 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo estático (Meta) | L3_05 — Receta gratis: juntas negras (tanda B ★) | 7,3 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo estático (Meta) | L3_12 — Receta gratis: parrilla (tanda B ★) | 7,3 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo estático (Meta) | L3_01 — Receta gratis: horno (tanda B) | 7,2 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo estático (Meta) | L3_07 — Receta gratis: chicle (tanda B) | 7,2 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo estático (Meta) | L3_02 — Receta gratis: microondas (tanda B) | 7,0 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo estático (Meta) | L3_10 — Receta gratis: pava (tanda B) | 7,0 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo estático (Meta) | L3_08 — Receta gratis: desodorante (tanda B) | 6,8 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo estático (Meta) | L3_06 — Receta gratis: vino (tanda B) | 6,5 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo estático (Meta) | L3_09 — Receta gratis: blancos amarillentos (tanda B) | 6,5 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo estático (Meta) | L3_14 — Receta gratis: espejo (tanda B) | 6,2 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo estático (Meta) | L3_15 — Receta gratis: campana (tanda B) | 6,2 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo estático (Meta) | L3_11 — Receta gratis: tuppers (tanda B) | 6,0 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | H1 — ¿Limpiar la casa… como fumar? (historia, tanda C ★) | 7,5 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | H2 — La mezcla más peligrosa de tu casa (historia, tanda C ★) | 7,1 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | H4 — ¿Plástico en el perfume del detergente? (historia, tanda C ★) | 6,6 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | H5 — El aire más cargado no está en la calle (historia, tanda C ★) | 6,1 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | H6 — Ese olor a limpio… ¿qué es? (historia, tanda C ★) | 6,0 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-29 | Eco Alacena | Creativo video (Meta) | H3 — Europa ya decidió. ¿Y tu etiqueta? (historia, tanda C) | 5,8 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
