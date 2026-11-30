@@ -19,24 +19,24 @@ fecha: 2026-11-30
 
 | # | Pieza | Tipo (rúbrica) | Nota | Lo peor | Arreglo principal |
 |---|---|---|---|---|---|
-| P5 | ¿Prunex te da energía? | Reel orgánico (4) | **7,7** | Producción incierta si se hace con avatar 720p | Grabarlo a cámara con el sobre en la mano |
+| P5 | No es un energizante | Reel orgánico (4) | **7,5** | Producción incierta si se hace con avatar 720p | Grabarlo a cámara con el sobre en la mano |
 | P6 | Historias encuesta | Genérica (9) | **7,5** | El frame 4 depende de que alguien pregunte | Si nadie pregunta, usar la pregunta más común de tus DMs |
-| P3 | Carrusel "El tercer café…" | Carrusel (5) | **7,3** | Slides 4 y 5 son listas parecidas a mil carruseles | Un detalle tuyo en cada paso ("el celu lo cargo en la cocina") |
+| P3 | Carrusel "3 cafés antes de las 11…" | Carrusel (5) | **7,3** | Slides 4 y 5 son listas parecidas a mil carruseles | Un detalle tuyo en cada paso ("el celu lo cargo en la cocina") |
 | P1 | Tres trabajos | Reel orgánico (4) | **7,0** | Retención: 35 s hablando sin cortes | Toma de apoyo cada 3 s (mostrador, aire, cables, taza) |
 | P2 | El tercer café | Reel orgánico (4) | **6,9** | Valor: los consejos son conocidos | Sumar el "por qué" de un paso, concreto y sin claim |
-| P4 | Así cierro el día | Reel orgánico (4) | **6,5** | Hook y CTA: sin voz dependen del texto | Primer texto más fuerte y CTA fijo los últimos 3 s |
+| P4 | Mi noche de Prunex1 | Reel orgánico (4) | **6,5** | Hook y CTA: sin voz dependen del texto | Primer texto más fuerte y CTA fijo los últimos 3 s |
 
-**Ranking:** la mejor es **P5** (gancho que contradice y genera confianza; va primero). Para rehacer, ninguna; la más floja es **P4**, que queda como pieza de apoyo. Orden de publicación: P5 → P3 → P1 → P2 → P4 → repetir la ganadora.
+**Ranking:** la mejor es **P5** ("te lo dice el que lo vende": contradice y genera confianza; va primero). En la versión 2 bajó de 7,7 a 7,5 porque ya no desmiente una pregunta del público (no existía): solo aclara qué no es el producto. Para rehacer, ninguna; la más floja es **P4**, que queda como pieza de apoyo. Orden de publicación: P5 → P3 → P1 → P2 → P4 → repetir la ganadora.
 
 ## Detalle por pieza
 
-### P5 · "¿Prunex te da energía?" · Rúbrica 4 · 7,7
+### P5 · "No es un energizante" (v2) · Rúbrica 4 · 7,5
 
 | Criterio | Peso | Nota | Por qué | Arreglo |
 |---|---|---|---|---|
-| ⛔ Hook | 3 | 8 | Pregunta que todos se hacen y un "no" seco en el segundo 2: corta el patrón de "este producto te cambia la vida". | — |
+| ⛔ Hook | 3 | 8 | "No es un energizante, te lo dice el que lo vende": contradicción en el segundo 1, corta el patrón de "este producto te cambia la vida". | — |
 | Retención | 2 | 7 | Cinco bloques cortos con texto nuevo en cada uno; la solución (14–27 s) es el tramo más largo. | Cortar la solución en dos planos: sobre en la mano, y después la taza. |
-| Valor | 2 | 8 | Desmiente un claim y explica qué es el producto: se comparte y genera confianza. | — |
+| Valor | 2 | 7 | Explica qué es el producto y qué no; la parte de "la base" es conocida. | Un detalle propio de tu base (qué dejaste o qué sumaste). |
 | Encaje con la cuenta | 1 | 9 | Producto + hábito, el pilar de la cuenta. | — |
 | CTA suave | 1 | 8 | RUTINA es concreto y coherente con lo que se promete. | — |
 | Producción | 1 | 6 | Con avatar HeyGen en 720p pierde credibilidad en una pieza que vive de la honestidad. | Grabarlo a cámara, con luz de ventana. |
@@ -51,14 +51,14 @@ fecha: 2026-11-30
 | Reutilizable | 1 | 8 | Sirve para cualquier producto de rutina (Vera+, Flora Liv). | — |
 | Tiempo/libertad | 2 | 8 | Cinco frames, sin edición. | — |
 
-### P3 · Carrusel · Rúbrica 5 · 7,3
+### P3 · Carrusel (v2) · Rúbrica 5 · 7,3
 
 | Criterio | Peso | Nota | Por qué | Arreglo |
 |---|---|---|---|---|
-| ⛔ Portada | 3 | 7 | "El tercer café no arregla la noche anterior" frena por la contradicción, pero tarda una lectura en entenderse. | Probar en la repetición: "3 cafés antes de las 11: el problema empezó anoche". |
+| ⛔ Portada | 3 | 7 | "3 cafés antes de las 11 no ordenan la base": concreta y con número; "la base" pide una segunda lectura. | En la repetición, probar "3 cafés antes de las 11 y el día igual cuesta". |
 | Progresión | 2 | 7 | Dolor → "no es tu culpa" → pasos; las slides 4 y 5 se parecen. | Un detalle tuyo por paso. |
 | Valor / guardable | 2 | 8 | Lista de 5 pasos con "guardalo para esta noche". | — |
-| Diseño legible | 2 | 7 | Se predice bien con ≤25 palabras por slide; la 6 está al límite. | Ingredientes en letra chica o fuera de la slide. |
+| Diseño legible | 2 | 7 | Se predice bien con ≤25 palabras por slide. | — |
 | CTA final | 1 | 8 | Doble: comentar cuál te cuesta, o RUTINA. | — |
 
 ### P1 · "Tres trabajos" · Rúbrica 4 · 7,0
@@ -83,15 +83,15 @@ fecha: 2026-11-30
 | CTA suave | 1 | 8 | RUTINA. | — |
 | Producción | 1 | 6 | Voz en off: si es sintética, lleva etiqueta de IA y pierde algo de cercanía. | Grabar la voz vos. |
 
-### P4 · "Así cierro el día" · Rúbrica 4 · 6,5
+### P4 · "Mi noche de Prunex1" (v2) · Rúbrica 4 · 6,5
 
 | Criterio | Peso | Nota | Por qué | Arreglo |
 |---|---|---|---|---|
-| ⛔ Hook | 3 | 6 | El POV es formato conocido; "después de un día largo de mostrador" lo hace tuyo, pero no tiene tensión. | "POV: 9 horas de mostrador y todavía me queda la noche para mí." **[confirmar]** |
+| ⛔ Hook | 3 | 6 | El POV es un formato conocido; "toca cada dos semanas" despierta algo de curiosidad, pero sin tensión. | La taza en primer plano desde el frame 1. |
 | Retención | 2 | 7 | Toma cada 2–3 s, dura 20 s: invita a verlo de nuevo. | — |
 | Valor | 2 | 6 | Lindo de ver, poco para guardar. | — |
 | Encaje con la cuenta | 1 | 8 | Estilo de vida + producto. | — |
-| CTA suave | 1 | 6 | Sin voz, el CTA dura 2 s y se pierde. | Dejar "Escribime RUTINA" fijo los últimos 3 s y repetirlo en el caption. |
+| CTA suave | 1 | 6 | Sin voz, el CTA se pierde fácil (ya quedó fijo los últimos 3 s). | Repetirlo como comentario fijado. |
 | Producción | 1 | 7 | Tomas simples de celular, luz baja cálida. | — |
 
 ## Qué traer para cerrar la auditoría
