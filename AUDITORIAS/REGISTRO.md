@@ -80,3 +80,9 @@
 | 2026-11-29 | Eco Alacena | Creativo video (Meta) | H5 — El aire más cargado no está en la calle (historia, tanda C ★) | 6,1 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
 | 2026-11-29 | Eco Alacena | Creativo video (Meta) | H6 — Ese olor a limpio… ¿qué es? (historia, tanda C ★) | 6,0 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
 | 2026-11-29 | Eco Alacena | Creativo video (Meta) | H3 — Europa ya decidió. ¿Y tu etiqueta? (historia, tanda C) | 5,8 | — | ⏳ | — | [[2026-11-29-eco-alacena-lotes-3-y-4-jurado]] |
+| 2026-11-30 | Fuxion · Prunex1 | Reel orgánico (IG) | P5 ¿Prunex te da energía? | 7,7 | — | ⏳ | — | [[2026-11-30-fuxion-prunex-energia]] |
+| 2026-11-30 | Fuxion · Prunex1 | Historias (IG) | P6 Encuesta ¿Cómo arrancás la mañana? | 7,5 | — | ⏳ | — | [[2026-11-30-fuxion-prunex-energia]] |
+| 2026-11-30 | Fuxion · Prunex1 | Carrusel (IG) | P3 El tercer café no arregla la noche anterior | 7,3 | — | ⏳ | — | [[2026-11-30-fuxion-prunex-energia]] |
+| 2026-11-30 | Fuxion · Prunex1 | Reel orgánico (IG) | P1 Tres trabajos (storytelling) | 7,0 | — | ⏳ | — | [[2026-11-30-fuxion-prunex-energia]] |
+| 2026-11-30 | Fuxion · Prunex1 | Reel orgánico (IG) | P2 El tercer café | 6,9 | — | ⏳ | — | [[2026-11-30-fuxion-prunex-energia]] |
+| 2026-11-30 | Fuxion · Prunex1 | Reel orgánico (IG) | P4 Así cierro el día (POV) | 6,5 | — | ⏳ | — | [[2026-11-30-fuxion-prunex-energia]] |
