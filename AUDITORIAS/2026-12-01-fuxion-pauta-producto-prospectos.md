@@ -5,7 +5,7 @@ modo: antes (con jurado en borrador)
 fecha: 2026-12-01
 ---
 
-> Plan y textos: `H:\AGENTE IA FUXION  WP\pauta-emprendersaludable-dic\PLAN-PAUTA.md` · Piezas de producto: `pauta-emprendersaludable-dic\producto\png\` · Videos: `creativos-afiliacionideo-5-animado\`.
+> Plan y textos: `H:\AGENTE IA FUXION  WP\pauta-emprendersaludable-dic\PLAN-PAUTA.md` · Piezas de producto: `pauta-emprendersaludable-dic\producto\png\` · Videos: `creativos-afiliacion\video-5-animado\`.
 
 # Revisión de políticas y auditoría · Pauta diciembre 2026
 
