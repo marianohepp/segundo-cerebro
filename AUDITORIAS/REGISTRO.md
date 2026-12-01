@@ -86,3 +86,7 @@
 | 2026-11-30 | Fuxion · Prunex1 | Reel orgánico (IG) | P1 Tres trabajos (storytelling) | 7,0 | — | ⏳ | — | [[2026-11-30-fuxion-prunex-energia]] |
 | 2026-11-30 | Fuxion · Prunex1 | Reel orgánico (IG) | P2 El tercer café | 6,9 | — | ⏳ | — | [[2026-11-30-fuxion-prunex-energia]] |
 | 2026-11-30 | Fuxion · Prunex1 | Reel orgánico (IG) | P4 Mi noche de Prunex1 (POV) | 6,5 | — | ⏳ | — | [[2026-11-30-fuxion-prunex-energia]] |
+| 2026-12-01 | Fuxion · pauta dic | Creativo imagen (Meta) | PROD B Prunex1 No es un energizante (imagen) · copy 7,4 · jurado 7,0 | 7,2 | — | ⏳ | — | [[2026-12-01-fuxion-pauta-producto-prospectos]] |
+| 2026-12-01 | Fuxion · pauta dic | Creativo carrusel (Meta) | PROD A Prunex1 3 cafés (carrusel 7) · copy 7,0 · jurado 6,8 | 7,1 | — | ⏳ | — | [[2026-12-01-fuxion-pauta-producto-prospectos]] |
+| 2026-12-01 | Fuxion · pauta dic | Creativo video (Meta) | PROSP A Lucas versión dolor (RUMBO) · copy 7,5 · jurado 7,2 | 6,9 | — | ⏳ | — | [[2026-12-01-fuxion-pauta-producto-prospectos]] |
+| 2026-12-01 | Fuxion · pauta dic | Creativo video (Meta) | PROSP B La decisión que postergás (RUMBO) · copy 6,9 · jurado 6,4 | 6,4 | — | ⏳ | — | [[2026-12-01-fuxion-pauta-producto-prospectos]] |
