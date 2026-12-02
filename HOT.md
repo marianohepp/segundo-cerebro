@@ -3,9 +3,11 @@
 > Lo primero que lee cada chat nuevo. Se refresca al cierre de sesión con /orden,
 > nunca a mitad. Lo largo vive en WIKI/estado-actual.md; esto es el resumen corto.
 
-_Última actualización: 2026-11-29_
+_Última actualización: 2026-12-01_
 
 ## Ahora
+- **Producto nuevo (ebooks):** elegido el recetario para bebés 6–36 meses (búsqueda 2026-12-01, 3 de 3 señales).
+  Carpeta `H:\CEREBRO EBOOKS\PRODUCTOS\recetario-bebes\`. Sigue la fase 01 Investigación.
 - **Eco Alacena ("La Biblia de la Limpieza Natural", AR$ 14.999):** las 4 rondas de testeo están cargadas
   como **borrador** en Meta (`BLN_TEST_ABO_2026-11`, 18 conjuntos a USD 5/día). No se publicó nada. Ronda 1 prendida;
   `R2_`/`R3_`/`R4_` apagadas para prender cada 48 h. Plan: `creativos/PLAN-CAMPANAS.md`. Reglas: [[proyecto-ebooks]].
@@ -15,6 +17,7 @@ _Última actualización: 2026-11-29_
 - Fuxion: contenido @emprendersaludable (kit de 12 piezas en H:\INBIZ).
 
 ## Decisiones recientes
+- 2026-12-01 — Próximo ebook a testear: recetario para bebés 6–36 meses. (fuente: yo, sesión 2026-12-01)
 - 2026-11-29 — Meta: Claude arma todo en borrador y Mariano revisa y publica. (fuente: yo, sesión 2026-11-29)
 - 2026-11-29 — En cada tanda salen los 5 mejores creativos, no todos (pauta USD 200/mes). (fuente: yo, sesión 2026-11-29)
 - 2026-11-29 — Sale primero la tanda A del lote 3 (App demo). (fuente: yo, sesión 2026-11-29)
@@ -32,3 +35,4 @@ _Última actualización: 2026-11-29_
 - WIKI/estado-actual.md desactualizado (2026-08-15). RAW/ con grabaciones de Zoom sin procesar.
 - Robot Meta Ads: falta token y cuenta publicitaria. Embudo PROA sin publicar.
 - Entrevista de objetivos LBDP: faltan bloques 4 (publicidad) y 5.
+- Recetario bebés: ver landings de Tejiendo Sonrisas y Recetas para Peques, precios faltantes, copy por revisor-politicas-meta.

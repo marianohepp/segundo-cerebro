@@ -4,6 +4,10 @@ Registro de qué se procesó y cuándo. Lo mantiene Claude.
 
 ---
 
+## 2026-12-01 — Ebooks: búsqueda de producto nuevo y elección
+- /buscar-productos en la Biblioteca de Anuncios (todo el mundo, en español, sin los que mandan a WhatsApp). Top 5 en `H:\CEREBRO EBOOKS\OUTPUTS\2026-12-01-busqueda-productos-abierta.md`.
+- Elegido el **recetario para bebés (6–36 meses)**: carpeta `H:\CEREBRO EBOOKS\PRODUCTOS\recetario-bebes\`, estado investigación. (fuente: yo, sesión 2026-12-01)
+
 ## 2026-11-29 — Eco Alacena: plan de campañas y 4 rondas en borrador en Meta
 - Plan de testeo en `H:\CEREBRO EBOOKS\PRODUCTOS\la-biblia-de-la-limpieza-natural\creativos\PLAN-CAMPANAS.md`: Spisso (regla), Bonardo (creativo) y Sangregorio (volumen). 4 rondas de 5 cada 48 h, USD 200.
 - Cargado en Meta como **borrador**, sin publicar: campaña `BLN_TEST_ABO_2026-11`, 18 conjuntos ABO a USD 5/día. Ronda 1 prendida; `R2_`/`R3_`/`R4_` apagadas. Mejoras de IA de Meta apagadas en todos los anuncios. Pedido de Mariano: "yo reviso y le doy el ok a publicar". (fuente: yo, sesión 2026-11-29)
