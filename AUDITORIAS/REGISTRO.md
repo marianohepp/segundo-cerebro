@@ -107,3 +107,5 @@
 | 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_15 A3 UGC IA alacena | 5,9 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
 | 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_09 A1 lista de compras (video reto) | 5,8 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
 | 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_12 A1/A6 heladera antes/ahora (estático) | 5,8 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Secuencia (mail) | Post-compra mail días 0–14 | 7,1 | — | ⏳ | — | [[2026-12-04-desinflama-post-compra]] |
+| 2026-12-04 | Desinflamá tu Panza | Secuencia (WhatsApp) | Post-compra WhatsApp días 0–14 | 7,8 | — | ⏳ | — | [[2026-12-04-desinflama-post-compra]] |
