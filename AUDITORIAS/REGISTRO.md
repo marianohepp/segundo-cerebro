@@ -91,3 +91,19 @@
 | 2026-12-01 | Fuxion · pauta dic | Creativo video (Meta) | PROSP A Lucas versión dolor (RUMBO) · copy 7,5 · jurado 7,2 | 6,9 | — | ⏳ | — | [[2026-12-01-fuxion-pauta-producto-prospectos]] |
 | 2026-12-01 | Fuxion · pauta dic | Creativo video (Meta) | PROSP B La decisión que postergás (RUMBO) · copy 6,9 · jurado 6,4 | 6,4 | — | ⏳ | — | [[2026-12-01-fuxion-pauta-producto-prospectos]] |
 | 2026-12-04 | Desinflamá tu Panza | Landing | Landing Impultienda v1 (muestra 3 recetas, sin reseñas, checkout sin probar) | 6,3 | — | ⏳ | — | [[2026-12-04-desinflama-landing]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_02 A4 milanesa (video receta) | 7,5 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_04 A5 pan dulce Fiestas (video receta) | 7,5 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_06 A7 3 errores en la cena (video) | 7,3 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_01 A2 cena 18 min (video receta) | 7,2 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_03 A3 pizza sin TACC (video receta) | 7,0 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_07 A1 día 1 a 7 (video reto) | 6,8 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_05 A6 kéfir (video receta) | 6,7 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_11 A4 carrusel 5 clásicos | 6,7 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_13 A7 UGC IA explica | 6,7 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_16 A7 imagen con pregunta | 6,6 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_08 A1 batch domingo (video reto) | 6,4 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_14 A2 UGC IA cena | 6,2 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_10 A5 mockup Fiestas (estático) | 6,0 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_15 A3 UGC IA alacena | 5,9 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_09 A1 lista de compras (video reto) | 5,8 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
+| 2026-12-04 | Desinflamá tu Panza | Creativo (Meta, guion) | L1_12 A1/A6 heladera antes/ahora (estático) | 5,8 | — | ⏳ | — | [[2026-12-04-desinflama-lote-1]] |
