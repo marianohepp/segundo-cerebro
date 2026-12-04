@@ -90,3 +90,4 @@
 | 2026-12-01 | Fuxion · pauta dic | Creativo carrusel (Meta) | PROD A Prunex1 3 cafés (carrusel 7) · copy 7,0 · jurado 6,8 | 7,1 | — | ⏳ | — | [[2026-12-01-fuxion-pauta-producto-prospectos]] |
 | 2026-12-01 | Fuxion · pauta dic | Creativo video (Meta) | PROSP A Lucas versión dolor (RUMBO) · copy 7,5 · jurado 7,2 | 6,9 | — | ⏳ | — | [[2026-12-01-fuxion-pauta-producto-prospectos]] |
 | 2026-12-01 | Fuxion · pauta dic | Creativo video (Meta) | PROSP B La decisión que postergás (RUMBO) · copy 6,9 · jurado 6,4 | 6,4 | — | ⏳ | — | [[2026-12-01-fuxion-pauta-producto-prospectos]] |
+| 2026-12-04 | Desinflamá tu Panza | Landing | Landing Impultienda v1 (muestra 3 recetas, sin reseñas, checkout sin probar) | 6,3 | — | ⏳ | — | [[2026-12-04-desinflama-landing]] |
