@@ -73,3 +73,19 @@ Veredicto: **producir con los cambios.** Los textos y la voz finales se revisan 
 ## Para cerrar
 - Cuando estén los archivos, pasar el control de calidad y que vote el jurado (si Mariano lo aprueba).
 - Con 48 h de pauta: hook rate, CTR, inicios de pago, compras y bumps de cada pieza, cargados en `creativos/seguimiento-creativos.xlsx`, y lo cerramos en modo 2.
+
+## Producción ronda 1: control de calidad (2026-12-04)
+Archivos: `CEREBRO EBOOKS/PRODUCTOS/desinflama-tu-panza/creativos/ronda-1/salida/DTP_L1_0{1,2,3,4,6}_*_{916,45}.mp4` (22 a 27 s). Formato: fotos IA con movimiento (zoom y paneo) + voz ElevenLabs Valeria + subtítulos + SFX + música baja. El audio queda a -14 LUFS.
+
+| Check | L1_01 | L1_02 | L1_03 | L1_04 | L1_06 |
+|---|---|---|---|---|---|
+| Audio sin cortes (voz por línea, concatenada) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Un solo idioma | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Texto en pantalla sin errores (revisado en cuadros) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Manos bien hechas; sin caras | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Sin material ajeno, logos o textos alucinados | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Sin precios ni promesas prohibidas (mismos textos ya revisados arriba) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| **Escuchado por una persona** (cómo pronuncia "TACC", ritmo) | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+
+**Pasan** salvo la escucha, que queda para Mariano. Las notas de guion no cambian.
+Riesgo de producción: son fotos con movimiento, no video real. Puede bajar el hook rate frente a un clip real. Si alguno gana, se le cambia el hook por un clip real (parche) y se compara.
