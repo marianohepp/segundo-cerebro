@@ -85,7 +85,7 @@ Archivos: `CEREBRO EBOOKS/PRODUCTOS/desinflama-tu-panza/creativos/ronda-1/salida
 | Manos bien hechas; sin caras | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Sin material ajeno, logos o textos alucinados | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Sin precios ni promesas prohibidas (mismos textos ya revisados arriba) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| **Escuchado por una persona** (cómo pronuncia "TACC", ritmo) | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| **Escuchado por una persona** (cómo pronuncia "TACC", ritmo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
-**Pasan** salvo la escucha, que queda para Mariano. Las notas de guion no cambian.
+**Pasan los 5.** Mariano los escuchó y aprobó el 2026-12-04. Las notas de guion no cambian.
 Riesgo de producción: son fotos con movimiento, no video real. Puede bajar el hook rate frente a un clip real. Si alguno gana, se le cambia el hook por un clip real (parche) y se compara.
